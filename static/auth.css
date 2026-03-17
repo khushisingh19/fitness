@@ -1,0 +1,121 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f4f6fb;
+height:100vh;
+}
+
+/* MAIN CONTAINER */
+
+.container{
+display:flex;
+height:100vh;
+}
+
+/* LEFT PANEL */
+
+.left{
+flex:1;
+background:linear-gradient(135deg,#5f2cff,#a64bf4);
+color:white;
+display:flex;
+flex-direction:column;
+justify-content:center;
+padding:80px;
+}
+
+.left h1{
+font-size:48px;
+margin-bottom:20px;
+}
+
+.left p{
+font-size:18px;
+max-width:420px;
+line-height:1.6;
+}
+
+/* RIGHT PANEL */
+
+.right{
+flex:1;
+background:#f4f5f7;
+display:flex;
+align-items:center;
+justify-content:center;
+}
+
+/* FORM CARD */
+
+.form-card{
+background:white;
+width:380px;
+padding:40px;
+border-radius:12px;
+box-shadow:0 10px 30px rgba(0,0,0,0.1);
+}
+
+.form-card h2{
+font-size:28px;
+margin-bottom:5px;
+}
+
+.subtitle{
+color:#777;
+margin-bottom:25px;
+}
+
+/* INPUTS */
+
+label{
+display:block;
+margin-top:12px;
+font-size:14px;
+}
+
+input{
+width:100%;
+padding:12px;
+margin-top:6px;
+border:1px solid #ddd;
+border-radius:6px;
+}
+
+/* BUTTON */
+
+button{
+width:100%;
+margin-top:20px;
+padding:12px;
+border:none;
+border-radius:6px;
+background:linear-gradient(135deg,#5f2cff,#a64bf4);
+color:white;
+font-size:16px;
+cursor:pointer;
+}
+
+button:hover{
+opacity:0.9;
+}
+
+/* LOGIN LINK */
+
+.login-link{
+text-align:center;
+margin-top:18px;
+font-size:14px;
+}
+
+.login-link a{
+color:#5f2cff;
+text-decoration:none;
+font-weight:bold;
+}

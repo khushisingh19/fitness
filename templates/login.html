@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Login</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='login.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- LEFT SIDE -->
+
+<div class="left">
+
+<h1>Fitness AI</h1>
+
+<p>
+Track your fitness activities, analyze progress, and get
+AI-powered workout recommendations — all in one platform.
+</p>
+
+</div>
+
+<!-- RIGHT SIDE -->
+
+<div class="right">
+
+<div class="login-card">
+
+<h2>Welcome Back</h2>
+<p class="subtitle">Please enter your details to sign in</p>
+
+<form action="/login" method="POST">
+
+<label>Email</label>
+<input type="email" name="email" placeholder="Enter your email">
+
+<label>Password</label>
+<input type="password" name="password" placeholder="Enter your password">
+
+<div class="options">
+<!-- <label>
+<input type="checkbox"> Remember me
+</label> -->
+
+<!-- <a href="#">Forgot password?</a> -->
+</div>
+
+<button type="submit">Sign In</button>
+
+<p class="register">
+Don't have an account?
+<a href="/register">Register</a>
+</p>
+
+</form>
+
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Fitness AI System</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='base.css') }}">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="layout">
+
+<!-- Sidebar -->
+<div class="sidebar">
+
+<h2 class="logo">Fitness AI</h2>
+
+<a href="/dashboard">Dashboard</a>
+<a href="/activity">Add Activity</a>
+<a href="/history">Activity History</a>
+<a href="/fitness_level">AI Fitness Level</a>
+<a href="/recommendation">Workout Plan</a>
+<a href="/graph">Fitness Graph</a>
+<a href="/achievements">Achievements</a>
+<a href="/">Logout</a>
+
+</div>
+
+
+<!-- Main Content -->
+<div class="main">
+
+{% block content %}
+{% endblock %}
+
+</div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="page-container">
+
+<h2 class="page-title">🏆 Your Achievements</h2>
+
+<div class="achievement-grid">
+
+{% for ach in achievements %}
+
+<div class="achievement-card">
+
+<div class="achievement-icon">
+{{ ach.icon }}
+</div>
+
+<h3>{{ ach.title }}</h3>
+
+<p>{{ ach.desc }}</p>
+
+</div>
+
+{% endfor %}
+
+</div>
+
+</div>
+
+{% endblock %}

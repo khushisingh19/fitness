@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Register</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='auth.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- LEFT SIDE -->
+
+<div class="left">
+
+<h1>Fitness AI</h1>
+
+<p>
+Join our fitness platform and track your workouts,
+analyze your activity and get AI-based recommendations.
+</p>
+
+</div>
+
+<!-- RIGHT SIDE -->
+
+<div class="right">
+
+<div class="form-card">
+
+<h2>Create Account</h2>
+<p class="subtitle">Please fill in the details to register</p>
+
+<form method="POST">
+
+<label>Name</label>
+<input type="text" name="name" placeholder="Enter your name">
+
+<label>Email</label>
+<input type="email" name="email" placeholder="Enter your email">
+
+<label>Password</label>
+<input type="password" name="password" placeholder="Enter your password">
+
+<button type="submit">Register</button>
+
+<p class="login-link">
+Have an account? <a href="/">Login</a>
+</p>
+
+</form>
+
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>

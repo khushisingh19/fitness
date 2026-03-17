@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='dashboard.css') }}">
+</head>
+
+<body>
+
+    <div class="layout">
+
+        <!-- SIDEBAR -->
+
+        <div class="sidebar">
+
+            <h2 class="logo">Fitness AI</h2>
+
+            <ul>
+
+                <li class="active">
+                    <a href="/dashboard">Dashboard</a>
+                </li>
+
+                <li>
+                    <a href="/activity">Add Activity</a>
+                </li>
+
+                <li>
+                    <a href="/history">Activity History</a>
+                </li>
+
+                <li>
+                    <a href="/fitness_level">AI Fitness Level</a>
+                </li>
+
+                <li>
+                    <a href="/recommendation">Workout Plan</a>
+                </li>
+
+                <li>
+                    <a href="/graph">Fitness Graph</a>
+                </li>
+
+            </ul>
+
+        </div>
+
+        <!-- MAIN CONTENT -->
+
+        <div class="main">
+
+            <!-- TOP BAR -->
+
+            <div class="topbar">
+
+                <h3>Dashboard</h3>
+
+                <div class="user">
+                    <a href="/">Logout</a>
+                </div>
+
+            </div>
+
+            <!-- STATS CARDS -->
+
+            <div class="cards">
+
+                <div class="card">
+                    <h4>Total Activities</h4>
+                    <p>12</p>
+                </div>
+
+                <div class="card">
+                    <h4>Total Calories</h4>
+                    <p>5400</p>
+                </div>
+
+                <div class="card">
+                    <h4>Total Steps</h4>
+                    <p>35000</p>
+                </div>
+
+            </div>
+
+            <!-- ANALYTICS SECTION -->
+
+            <div class="analytics">
+
+                <h3>Fitness Progress</h3>
+
+                <div class="progress">
+
+                    <label>Steps Progress</label>
+                    <div class="bar">
+                        <div class="fill" style="width:70%"></div>
+                    </div>
+
+                    <label>Calories Burn</label>
+                    <div class="bar">
+                        <div class="fill" style="width:50%"></div>
+                    </div>
+
+                    <label>Workout Duration</label>
+                    <div class="bar">
+                        <div class="fill" style="width:60%"></div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>

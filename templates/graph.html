@@ -1,0 +1,61 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="page-container">
+
+<h2 class="page-title">Fitness Progress Graph</h2>
+
+<div class="card">
+
+<div class="graph-container">
+<canvas id="fitnessChart"></canvas>
+</div>
+
+</div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script>
+
+var ctx = document.getElementById('fitnessChart').getContext('2d');
+
+var chart = new Chart(ctx, {
+type: 'line',
+data: {
+labels: {{ labels|safe }},
+datasets: [
+{
+label: 'Steps',
+data: {{ steps|safe }},
+borderColor: '#6c63ff',
+fill: false,
+tension:0.3
+},
+{
+label: 'Calories',
+data: {{ calories|safe }},
+borderColor: '#10b981',
+fill:false,
+tension:0.3
+},
+{
+label: 'Duration',
+data: {{ duration|safe }},
+borderColor: '#f59e0b',
+fill:false,
+tension:0.3
+}
+]
+},
+options: {
+responsive: true,
+maintainAspectRatio: false
+}
+});
+
+</script>
+
+{% endblock %}

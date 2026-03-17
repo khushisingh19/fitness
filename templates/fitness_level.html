@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="page-container">
+
+<h2 class="page-title">AI Fitness Level</h2>
+
+<div class="card">
+
+<table class="fitness-table">
+
+<thead>
+<tr>
+<th>Steps</th>
+<th>Calories</th>
+<th>Duration</th>
+<th>Fitness Level</th>
+</tr>
+</thead>
+
+<tbody>
+
+{% for row in data %}
+
+<tr>
+
+<td>{{ row[0] }}</td>
+<td>{{ row[1] }}</td>
+<td>{{ row[2] }}</td>
+
+<td>
+<span class="level {{ row[3]|lower }}">
+{{ row[3] }}
+</span>
+</td>
+
+</tr>
+
+{% endfor %}
+
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+
+{% endblock %}

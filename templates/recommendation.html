@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>AI Workout Recommendation</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='recommendation.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1 class="title">AI Workout Recommendation</h1>
+
+<div class="card">
+
+<table>
+
+<thead>
+<tr>
+<th>Steps</th>
+<th>Calories</th>
+<th>Duration</th>
+<th>Fitness Level</th>
+<th>Workout Plan</th>
+</tr>
+</thead>
+
+<tbody>
+
+{% for row in data %}
+
+<tr>
+
+<td>{{row.steps}}</td>
+<td>{{row.calories}}</td>
+<td>{{row.duration}}</td>
+
+<td>
+<span class="badge {{row.fitness_level|lower}}">
+{{row.fitness_level}}
+</span>
+</td>
+
+<td class="workout">
+{{row.workout_recommendation}}
+</td>
+
+</tr>
+
+{% endfor %}
+
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+
+</body>
+</html>

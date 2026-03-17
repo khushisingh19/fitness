@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="page-container">
+
+<h2 class="page-title">Activity History</h2>
+
+<div class="card">
+
+<table class="history-table">
+
+<thead>
+<tr>
+<th>ID</th>
+<th>Steps</th>
+<th>Calories</th>
+<th>Duration</th>
+</tr>
+</thead>
+
+<tbody>
+
+{% for activity in activities %}
+
+<tr>
+<td>{{ activity[0] }}</td>
+<td>{{ activity[1] }}</td>
+<td>{{ activity[2] }}</td>
+<td>{{ activity[3] }}</td>
+</tr>
+
+{% endfor %}
+
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+
+{% endblock %}
